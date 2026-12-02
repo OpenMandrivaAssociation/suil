@@ -2,7 +2,7 @@
 
 Name:           suil
 Version:        0.10.26
-Release:        1
+Release:        2
 Summary:        Lightweight C library for loading and wrapping LV2 plugin UIs
 
 %define lib_major       0
@@ -12,7 +12,7 @@ Summary:        Lightweight C library for loading and wrapping LV2 plugin UIs
 
 Source0:        https://download.drobilla.net/%{name}-%{version}.tar.xz
 #Patch0:         suil-0.10.0-linking.patch
-URL:            https://drobilla.net/software/suil/
+URL:            https://gitlab.com/lv2/suil
 License:        MIT-like
 Group:          System/Libraries
 
